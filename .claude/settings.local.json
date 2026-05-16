@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//mnt/e/daima/github/**)",
+      "Read(//e//**)",
+      "Bash(xargs grep:*)"
+    ]
+  }
+}
